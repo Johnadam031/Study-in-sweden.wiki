@@ -34,13 +34,13 @@ The appraisal of their instructive foundation will be done on when understudies 
 
 **What's the typical application process for Masters level courses in Sweden?**
 
-* 1: understudies must discover the degree program, total research require to apply for ace level affirmation in Sweden University. 
-* 2: understudies must look at the passage necessity and cutoff time of this program. Understudies check the official site of the college, where they need to apply for ace's level course. 
-* 3: understudies should some significant archives for application accommodation in college, for example, online application form, general qualification records, authentication of English language capability, documentation that your program explicit section necessities and application expense which depends on SEK 900 for global understudies. 
-* 4: stand by to get the letter of acknowledgment from the college. 
-* 5: after got college acknowledgment letter understudies must apply for occupant grant which is critical to remain more than 3 of length study in Sweden. 
+* understudies must discover the degree program, total research require to apply for ace level affirmation in Sweden University. 
+* understudies must look at the passage necessity and cutoff time of this program. Understudies check the official site of the college, where they need to apply for ace's level course. 
+* understudies should some significant archives for application accommodation in college, for example, online application form, general qualification records, authentication of English language capability, documentation that your program explicit section necessities and application expense which depends on SEK 900 for global understudies. 
+* stand by to get the letter of acknowledgment from the college. 
+* after got college acknowledgment letter understudies must apply for occupant grant which is critical to remain more than 3 of length study in Sweden. 
 
-**What are the language necessities for global understudies to concentrate in Sweden? **
+**What are the language necessities for global understudies to concentrate in Sweden?**
 
 Understudies must have English capability abilities to apply for any Sweden college. Worldwide understudies must have ILETS and TOEFL testaments for language prerequisite of Sweden college confirmation. 
 
